@@ -1,0 +1,21 @@
+{
+ "generatedAt": "2026-12-16T04:14:02Z",
+ "sources": [
+  {
+   "name": "Headcount Labs (Workday/iCIMS/SmartRecruiters/+)",
+   "status": "not_configured",
+   "count": 0
+  },
+  {
+   "name": "USAJobs",
+   "status": "not_configured",
+   "count": 0
+  },
+  {
+   "name": "LinkedIn/Indeed/Glassdoor/ZipRecruiter (via JSearch)",
+   "status": "not_configured",
+   "count": 0
+  }
+ ],
+ "jobs": []
+}
